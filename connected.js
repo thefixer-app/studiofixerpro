@@ -1,7 +1,7 @@
 // Where Google sends the line producer back. It hands the one-time code to The Fixer's sending program and shows the answer.
 // SEND_TO stays empty until that program exists. While it is empty nothing leaves this page.
 (function () {
-  var SEND_TO = '';
+  var SEND_TO = 'https://script.google.com/macros/s/AKfycbxi3x_NIjjhc_lALvv8y9fcsY5OjR6mLFG0ybErxG632gDCdZtucZGx1_KT0vutPDXtFg/exec';
   var q = new URLSearchParams(location.search), code = q.get('code'), state = q.get('state'), error = q.get('error');
   if (location.search) history.replaceState(null, '', location.pathname);   // take the code out of the address bar
   function show(head, text) { document.getElementById('head').textContent = head; document.getElementById('msg').textContent = text; }
